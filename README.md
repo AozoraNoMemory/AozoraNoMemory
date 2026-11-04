@@ -15,6 +15,7 @@ $\color{#EFCF7F}{\textbf{ “ I wonder, can you see how I love you? ”}}$
   <a href="https://aozora-no-memory.straw.page/">〔strawpage〕</a> ♡
   <a href="https://artfight.net/~aozoranomemory">〔artfight〕</a> ♡
   <a href="https://en.pronouns.page/@AozoraNoMemory">〔prnspage〕</a> ♡
-  <a href="https://guns.lol/aozoranomemory">〔guns〕</a>
+  <a href="https://guns.lol/aozoranomemory">〔guns〕</a> ♡
+  <a href="pluralkit.xyz/s/tkcjzt">〔pluralkit〕</a> 
 </div>
 
