@@ -1,5 +1,5 @@
  <p align="center">
-#### $\color{#910F07}{\textbf{“ Nevertheless I long—I pine, all my days— ”}}$
+$\color{#910F07}{\textbf{“ Nevertheless I long—I pine, all my days— ”}}$
   
 </p>
 
