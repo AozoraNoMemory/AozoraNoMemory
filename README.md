@@ -6,7 +6,7 @@ $\color{#910F07}{\textbf{“ Nevertheless I long—I pine, all my days— ”}}$
 ![](https://file.garden/aPvAQU9PkXWKuMWE/G8A3UBpXQAEciZV.jpg)
 
  <p align="center">
-$\color{#910F07}{\textbf{ “ to travel home and see the dawn of my return. ”}}$
+$\color{#AF1B08}{\textbf{ “ to travel home and see the dawn of my return. ”}}$
 </p>
 
 <p align="center">
