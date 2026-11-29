@@ -1,17 +1,17 @@
  <p align="center">
-$\color{#EFCF7F}{\textbf{“ Nevertheless I long—I pine, all my days— ”}}$
+$\color{#910F07}{\textbf{“ Nevertheless I long—I pine, all my days— ”}}$
   
 </p>
 
 ![](https://file.garden/aPvAQU9PkXWKuMWE/G8A3UBpXQAEciZV.jpg)
 
  <p align="center">
-$\color{#EFCF7F}{\textbf{ “ I wonder, can you see how I love you? ”}}$
+$\color{#910F07}{\textbf{ “ to travel home and see the dawn of my return. ”}}$
 </p>
 
- <p align="center">
-[![divider](https://file.garden/aPvAQU9PkXWKuMWE/tumblr_04558afa23511a46419ffe2daeb5f961_cb48a1bf_500.png)
-⠀</p>
+<p align="center">
+  <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_04558afa23511a46419ffe2daeb5f961_cb48a1bf_500.png" alt="divider"/>
+</p>
 
 <div align="center">
   <a href="https://aozoranomemory.atabook.org/">〔atabook〕</a> ♡ 
