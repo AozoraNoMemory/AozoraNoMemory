@@ -7,11 +7,12 @@ $\color{#EFCF7F}{\textbf{“ Nevertheless I long—I pine, all my days— ”}}$
 
  <p align="center">
 $\color{#EFCF7F}{\textbf{ “ I wonder, can you see how I love you? ”}}$
-  
 </p>
 
+ <p align="center">
 [![divider](https://file.garden/aPvAQU9PkXWKuMWE/tumblr_04558afa23511a46419ffe2daeb5f961_cb48a1bf_500.png)
-⠀
+⠀</p>
+
 <div align="center">
   <a href="https://aozoranomemory.atabook.org/">〔atabook〕</a> ♡ 
   <a href="https://aozora-no-memory.straw.page/">〔strawpage〕</a> ♡
