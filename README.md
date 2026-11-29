@@ -1,5 +1,5 @@
  <p align="center">
-<h6> $\color{#910F07}{\textbf{“ Nevertheless I long—I pine, all my days— ”}}$
+<h4> $\color{#910F07}{\textbf{“ Nevertheless I long—I pine, all my days— ”}}$
 </p>
 
 ![](https://file.garden/aPvAQU9PkXWKuMWE/tumblr_90ba77565e228607362487aa59c4636a_d6364633_1280.png)
