@@ -13,6 +13,11 @@ $\color{#AF1B08}{\textbf{ “ to travel home and see the dawn of my return. ”}
   <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_04558afa23511a46419ffe2daeb5f961_cb48a1bf_500.png" alt="divider"/>
 </p>
 
+ <p align="center">
+$\color{#AF1B08}{\textbf{ Call me Ciel, any/all prns. Autistic Phys Disabled OSDD System, please bear this in mind! }}$
+  $\color{#AF1B08}{\textbf{ Local LCB 12 , LCB 4 fan. Musipro fanatic and long-time pjm obsessor }}$
+</p>
+
 <div align="center">
   <a href="https://aozoranomemory.atabook.org/">〔atabook〕</a> ♡ 
   <a href="https://aozora-no-memory.straw.page/">〔strawpage〕</a> ♡
