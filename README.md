@@ -3,7 +3,7 @@ $\color{#910F07}{\textbf{“ Nevertheless I long—I pine, all my days— ”}}$
   
 </p>
 
-![](https://file.garden/aPvAQU9PkXWKuMWE/G8A3UBpXQAEciZV.jpg)
+![](https://file.garden/aPvAQU9PkXWKuMWE/tumblr_90ba77565e228607362487aa59c4636a_d6364633_1280.png)
 
  <p align="center">
 $\color{#AF1B08}{\textbf{ “ to travel home and see the dawn of my return. ”}}$
