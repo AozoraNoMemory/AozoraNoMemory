@@ -14,7 +14,7 @@ $\color{#AF1B08}{\textbf{ “ to travel home and see the dawn of my return. ”}
 </p>
 
  <p align="center">
-$\color{#BB3E0F}{\textbf{ Call me Ciel, any/all prns. Autistic Phys Disabled OSDD System, please bear this in mind! }}$
+$\color{#910F07}{\textbf{ Call me Ciel, any/all prns. Autistic Phys Disabled OSDD System, please bear this in mind! }}$
   $\color{#D43F0C}{\textbf{ Local LCB 12 , LCB 4 fan. Musipro fanatic and long-time pjm obsessor }}$
 </p>
 
