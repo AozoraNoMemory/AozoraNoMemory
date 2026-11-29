@@ -1,14 +1,16 @@
  <p align="center">
-$\color{#E0A34C}{\textbf{ “ I wonder, can you hear my wishes for you? ”}}$
+$\color{#EFCF7F}{\textbf{“ Nevertheless I long—I pine, all my days— ”}}$
+  
 </p>
 
-![](https://file.garden/aPvAQU9PkXWKuMWE/tumblr_b9cdf7386c14efe4ad07b6fa7d515ba7_sb1b3d604_2048.png)
+![](https://file.garden/aPvAQU9PkXWKuMWE/G8A3UBpXQAEciZV.jpg)
 
  <p align="center">
 $\color{#EFCF7F}{\textbf{ “ I wonder, can you see how I love you? ”}}$
+  
 </p>
 
-[![divider](https://file.garden/aPvAQU9PkXWKuMWE/sdsdsdsd.png)
+[![divider](https://file.garden/aPvAQU9PkXWKuMWE/tumblr_04558afa23511a46419ffe2daeb5f961_cb48a1bf_500.png)
 ⠀
 <div align="center">
   <a href="https://aozoranomemory.atabook.org/">〔atabook〕</a> ♡ 
