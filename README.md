@@ -32,7 +32,6 @@ $\color{#910F07}{\textbf{ Interaction and c+h is encouraged! Whisper to get my a
   <a href="https://aozora-no-memory.straw.page/">〔strawpage〕</a> ♡
   <a href="https://artfight.net/~aozoranomemory">〔artfight〕</a> ♡
   <a href="https://en.pronouns.page/@AozoraNoMemory">〔prnspage〕</a> ♡
-  <a href="https://guns.lol/aozoranomemory">〔guns〕</a> ♡
-  <a href="https://pluralkit.xyz/s/tkcjzt">〔pluralkit〕</a> 
+  <a href="https://guns.lol/aozoranomemory">〔guns〕</a> 
 </div>
 
