@@ -1,12 +1,14 @@
  <p align="center">
-$\color{#910F07}{\textbf{“ Nevertheless I long—I pine, all my days— ”}}$
+$\color{#910F07}{\textbf{“ Sitting pretty in the prime of life... ”}}$
 </p>
 
-<img width="498" height="498" alt="vsmp-vampires-smp" src="https://github.com/user-attachments/assets/28dabd10-daa9-4ec8-a803-8413574bcfd8" />
+<p align="center">
+  <img src="https://file.garden/aPvAQU9PkXWKuMWE/vsmp-vampires-smp.gif" alt="scott jumpscare"/>
+</p>
 
 
  <p align="center">
-$\color{#AF1B08}{\textbf{ “ to travel home and see the dawn of my return. ”}}$
+$\color{#AF1B08}{\textbf{ “ I'm so tasty and the price is right. ”}}$
 </p>
 ⠀
 <p align="center">
@@ -16,11 +18,8 @@ $\color{#AF1B08}{\textbf{ “ to travel home and see the dawn of my return. ”}
  <p align="center">
 $\color{#910F07}{\textbf{ Call me Ciel, any/all prns. Autistic Phys Disabled OSDD System, please bear this in mind! }}$
 </p>
-  <p align="center">
-  $\color{#D43F0C}{\textbf{ Local LCB 12 + LCB 4 fan. Musipro fanatic and long-time pjm obsessor }}$
-</p>
    <p align="center">
-$\color{#910F07}{\textbf{ Interaction and c+h is encouraged! Whisper to get my attention! }}$
+$\color{#AF1B08}{\textbf{ Interaction and c+h is encouraged! Whisper to get my attention! }}$
 </p>
 
 <p align="center">
