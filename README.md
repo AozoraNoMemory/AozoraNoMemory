@@ -2,7 +2,8 @@
 $\color{#910F07}{\textbf{“ Nevertheless I long—I pine, all my days— ”}}$
 </p>
 
-![](https://file.garden/aPvAQU9PkXWKuMWE/tumblr_90ba77565e228607362487aa59c4636a_d6364633_1280.png)
+<img width="498" height="498" alt="vsmp-vampires-smp" src="https://github.com/user-attachments/assets/28dabd10-daa9-4ec8-a803-8413574bcfd8" />
+
 
  <p align="center">
 $\color{#AF1B08}{\textbf{ “ to travel home and see the dawn of my return. ”}}$
