@@ -1,30 +1,24 @@
- <p align="center">
-$\color{#910F07}{\textbf{“ Sitting pretty in the prime of life... ”}}$
-</p>
 
 <p align="center">
-  <img src="https://file.garden/aPvAQU9PkXWKuMWE/vsmp-vampires-smp.gif" alt="scott jumpscare"/>
+  <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_90ba77565e228607362487aa59c4636a_d6364633_1280%20(1)%20(1).png" alt="scott jumpscare"/>
 </p>
 
 
  <p align="center">
-$\color{#AF1B08}{\textbf{ “ I'm so tasty and the price is right. ”}}$
+$\color{#45A3A5}{\textbf{“ I shine only with the light you gave me.. ”}}$
 </p>
 ⠀
 <p align="center">
-  <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_04558afa23511a46419ffe2daeb5f961_cb48a1bf_500.png" alt="divider"/>
+  <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_8b824a0919d5d0fb5214bdae958d4ef4_e99f5d9e_2048%20(1).png" alt="divider"/>
 </p>
 
  <p align="center">
-$\color{#910F07}{\textbf{ Call me Ciel, any/all prns. Autistic Phys Disabled OSDD System, please bear this in mind! }}$
+$\color{#246784}{\textbf{ Call me Ciel, any/all prns. Autistic Phys Disabled OSDD System, please bear this in mind! }}$
 </p>
    <p align="center">
-$\color{#AF1B08}{\textbf{ Interaction and c+h is encouraged! Whisper to get my attention! }}$
+$\color{#31487A}{\textbf{ Interaction and c+h is encouraged! Whisper to get my attention! }}$
 </p>
 
-<p align="center">
-  <img src="https://file.garden/aPvAQU9PkXWKuMWE/tumblr_d4177dd8b460e096ab00c3ced9db20eb_4ce74e53_2048.png" alt="divider"/>
-</p>
 ⠀
 
 <div align="center">
